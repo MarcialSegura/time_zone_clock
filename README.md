@@ -1,3 +1,6 @@
+*Update: Archiving this repo newer repo opening. No open issues.*
+
+
 # Multi-Zone Clock (Tkinter)
 
 A lightweight, touch-friendly **multi-timezone digital clock** written in Python using Tkinter.
